@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**Mukesh/Mukesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ms3233-max/ms3233-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
